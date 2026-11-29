@@ -97,6 +97,14 @@
     {
       "source": "/obrigado/",
       "destination": "/skyvault-obg/index.html"
+    },
+    {
+      "source": "/obg",
+      "destination": "/skyvault-obg/index.html"
+    },
+    {
+      "source": "/obg/",
+      "destination": "/skyvault-obg/index.html"
     }
   ]
 }

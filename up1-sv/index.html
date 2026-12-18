@@ -862,16 +862,53 @@
           <!-- Error message (hidden by default) -->
           <div class="nexfy-error" data-nexfy-error></div>
 
-          <!-- Accept Button -->
-          <a class="cta-accept" href="https://go.centerpag.com/PPU38CQ4AU8?upsell=true" target="_top" style="text-decoration:none;">
-            YES, I WANT THE AI! ADD NOW →
-          </a>
-          <p style="font-size: var(--fs-xs); color: var(--muted); margin-bottom: var(--space-6);">One-click purchase — Uses the same card from your SkyVault order</p>
+          <!-- Cakto Upsell Buttons -->
+<div>
+  <meta charset="UTF-8">
+  <cakto-upsell-buttons>
+    <cakto-upsell-accept
+      bg-color="#007925ff"
+      text-color="#ffffff"
+      upsell-accept-url="https://skyvault.grow-za.online/up2"
+      offer-id="3a865un"
+      offer-type="upsell"
+      upsell-reject-url="https://skyvault.grow-za.online/up2"
+    >
+      YES, I WANT THE AI! ADD NOW →
+    </cakto-upsell-accept>
+    <cakto-upsell-reject
+      upsell-reject-url="https://skyvault.grow-za.online/up2"
+    >
+      No thanks, I&#x27;ll do everything manually
+    </cakto-upsell-reject>
+  </cakto-upsell-buttons>
 
-          <!-- Decline Button -->
-          <a class="cta-decline" href="https://skyvault.grow-za.online/obg" target="_top">
-            No thanks, I'll do everything manually
-          </a>
+  <style>
+    /* Botão de recusar upsell (mesmo design do botão anterior) */
+    cakto-upsell-reject { display: block; width: 100%; }
+    cakto-upsell-reject::part(button) {
+      display: block;
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: var(--space-3);
+      color: var(--muted);
+      font-size: var(--fs-small);
+      text-align: center;
+      cursor: pointer;
+      text-decoration: underline;
+      background: none;
+      border: none;
+      transition: color var(--transition-fast);
+    }
+    cakto-upsell-reject::part(button):hover {
+      color: var(--text-secondary);
+    }
+  </style>
+
+  <script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+</div>
+          <p style="font-size: var(--fs-xs); color: var(--muted); margin-bottom: var(--space-6);">One-click purchase — Uses the same card from your SkyVault order</p>
 
         </div>
       </div>

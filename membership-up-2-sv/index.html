@@ -525,14 +525,51 @@
         <div class="container">
             <div style="max-width: 600px; margin: 0 auto; background: var(--surface-elevated); padding: var(--space-8); border-radius: var(--border-radius-xl); box-shadow: var(--shadow-xl); text-align:center;">
 
-                <!-- Botoes NexFy Upsell - texto vem do dashboard automaticamente -->
-                <a href="https://go.centerpag.com/PPU38CQ4ATU?upsell=true" class="nexfy-btn-accept" style="display:block;text-decoration:none;text-align:center;">
-                  Yes, I want to save!
-                </a>
+<div>
+  <meta charset="UTF-8">
+  <cakto-upsell-buttons>
+    <cakto-upsell-accept
+      bg-color="#06ae00ff"
+      text-color="#ffffff"
+      upsell-accept-url="https://skyvault.grow-za.online/obg"
+      offer-id="a4bs2e5"
+      offer-type="upsell"
+      upsell-reject-url="https://skyvault.grow-za.online/obg"
+    >
+      Yes, I want to save!
+    </cakto-upsell-accept>
+    <cakto-upsell-reject
+      upsell-reject-url="https://skyvault.grow-za.online/obg"
+    >
+      No, I don&#x27;t mind spending more
+    </cakto-upsell-reject>
+  </cakto-upsell-buttons>
 
-                <a href="https://skyvault.grow-za.online/obg" class="nexfy-btn-decline" style="display:block;text-decoration:none;text-align:center;">
-                  No, I don't mind spending more
-                </a>
+  <style>
+    /* Botão de recusar upsell (mesmo design do botão anterior) */
+    cakto-upsell-reject { display: block; width: 100%; }
+    cakto-upsell-reject::part(button) {
+      display: block;
+      width: 100%;
+      padding: var(--space-3) var(--space-6);
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: var(--border-radius-lg);
+      font-weight: var(--fw-normal);
+      font-size: var(--fs-small);
+      text-align: center;
+      cursor: pointer;
+      transition: all var(--transition-normal);
+    }
+    cakto-upsell-reject::part(button):hover {
+      background: var(--surface);
+      color: var(--text-secondary);
+    }
+  </style>
+
+  <script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+</div>
 
             </div>
         </div>
